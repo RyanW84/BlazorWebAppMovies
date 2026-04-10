@@ -8,7 +8,7 @@ namespace BlazorWebAppMovies.Models
         public int Id { get; set; }
         public string? Title { get; set; }
         public DateOnly ReleaseDate { get; set; }
-        public string? Generic { get; set; }
+        public string? Genre { get; set; }
 
         [DataType(DataType.Currency)]
         [Column(TypeName = "TEXT")]
