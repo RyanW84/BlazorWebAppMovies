@@ -57,7 +57,11 @@ TemporaryDependencyNodeTargetIdentifier=net10.0
 /warnaserror+:NU1605,SYSLIB0011
 
 [sourceFiles]
-BlazorWebAppMoviesContext.cs
+Data/BlazorWebAppMoviesContext.cs
+Migrations/
+ 20260410131726_InitialCreate.cs
+ 20260410131726_InitialCreate.Designer.cs
+ BlazorWebAppMoviesContextModelSnapshot.cs
 Models/Movie.cs
 obj/Debug/net10.0/
  .NETCoreApp,Version=v10.0.AssemblyAttributes.cs

@@ -11,7 +11,7 @@ namespace BlazorWebAppMovies.Models
         public string? Generic { get; set; }
 
         [DataType(DataType.Currency)]
-        [Column(TypeName = "decimal 18, 2")]
+        [Column(TypeName = "TEXT")]
         public decimal Price { get; set; }
     }
 }

@@ -1,10 +1,16 @@
 using BlazorWebAppMovies.Components;
 using Microsoft.EntityFrameworkCore;
 
-var builder = WebApplication.CreateBuilder(args);
-var connectionString = builder.Configuration.GetConnectionString("BlazorWebAppMoviesContext") ?? throw new InvalidOperationException("Connection string 'BlazorWebAppMoviesContext' not found.");
+WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
+var connectionString =
+    builder.Configuration.GetConnectionString("BlazorWebAppMoviesContext")
+    ?? throw new InvalidOperationException(
+        "Connection string 'BlazorWebAppMoviesContext' not found."
+    );
 
-builder.Services.AddDbContextFactory<BlazorWebAppMoviesContext>(options => options.UseSqlite(connectionString));
+builder.Services.AddDbContextFactory<BlazorWebAppMoviesContext>(options =>
+    options.UseSqlite(connectionString)
+);
 
 builder.Services.AddQuickGridEntityFrameworkAdapter();
 
@@ -13,7 +19,7 @@ builder.Services.AddDatabaseDeveloperPageExceptionFilter();
 // Add services to the container.
 builder.Services.AddRazorComponents().AddInteractiveServerComponents();
 
-var app = builder.Build();
+WebApplication app = builder.Build();
 
 // Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())
