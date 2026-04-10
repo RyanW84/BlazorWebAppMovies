@@ -57,6 +57,7 @@ TemporaryDependencyNodeTargetIdentifier=net10.0
 /warnaserror+:NU1605,SYSLIB0011
 
 [sourceFiles]
+BlazorWebAppMoviesContext.cs
 Models/Movie.cs
 obj/Debug/net10.0/
  .NETCoreApp,Version=v10.0.AssemblyAttributes.cs
@@ -379,6 +380,9 @@ Program.cs
 <NUGET>/
  azure.core/1.47.1/lib/net8.0/Azure.Core.dll
  azure.identity/1.14.2/lib/net8.0/Azure.Identity.dll
+ microsoft.aspnetcore.components.quickgrid.entityframeworkadapter/10.0.5/lib/net10.0/Microsoft.AspNetCore.Components.QuickGrid.EntityFrameworkAdapter.dll
+ microsoft.aspnetcore.components.quickgrid/10.0.5/lib/net10.0/Microsoft.AspNetCore.Components.QuickGrid.dll
+ microsoft.aspnetcore.diagnostics.entityframeworkcore/10.0.5/lib/net10.0/Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
  microsoft.bcl.asyncinterfaces/8.0.0/lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll
  microsoft.bcl.cryptography/9.0.4/lib/net9.0/Microsoft.Bcl.Cryptography.dll
  microsoft.data.sqlclient/6.1.1/ref/net9.0/Microsoft.Data.SqlClient.dll
@@ -455,6 +459,12 @@ Components/
  Pages/
   Error.razor
   Home.razor
+  MoviePages/
+   Create.razor
+   Delete.razor
+   Details.razor
+   Edit.razor
+   Index.razor
   NotFound.razor
  Routes.razor
  _Imports.razor
@@ -468,6 +478,12 @@ Components/
  Pages/
   Error.razor
   Home.razor
+  MoviePages/
+   Create.razor
+   Delete.razor
+   Details.razor
+   Edit.razor
+   Index.razor
   NotFound.razor
  Routes.razor
  _Imports.razor
