@@ -1,0 +1,91 @@
+
+
+# Build outputs
+bin/
+obj/
+dist/
+publish/
+*.dll
+*.exe
+*.pdb
+*.nupkg
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+*.userprefs
+*.user
+*.userosscache
+*.sln.docstates
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# IDE specific files
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# User/environment specific
+appsettings.local.json
+appsettings.Development.local.json
+appsettings.Production.local.json
+*.local.json
+.env
+.env.local
+.env.*.local
+
+# NuGet
+.nuget/
+packages/
+*.nuspec
+
+# npm/node (if using npm for frontend)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Test results and coverage
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+
+# Logs
+logs/
+*.log
+
+# Local publish outputs
+local-publish/
+
+# Hot Reload
+.hotreloadignore
+
+# Rider
+.idea/
+*.sln.iml
+
+# MacOS
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Generated files
+*.generated.ts
+*.generated.cs
+
+# Web app specific
+wwwroot/lib/
+wwwroot/dist/
+
+# GitHub AI rules
+.github/instructions/codacy.instructions.md
